@@ -4,7 +4,7 @@ public class variables {
         // real  no = float, double
         // character = char
         // boolean = boolean
-
+        
         byte b = 10 ;
         short s = 100 ;
         int i = 1000;
